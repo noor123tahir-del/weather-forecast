@@ -1,0 +1,26 @@
+*{box-sizing:border-box}html,body{height:100%}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#0f1115;color:#e7e9ee}
+.topbar{position:sticky;top:0;z-index:10;display:flex;gap:12px;align-items:center;justify-content:space-between;padding:14px 18px;border-bottom:1px solid #222}
+.brand{font-weight:700;font-size:20px;letter-spacing:.4px}
+.search{display:flex;gap:8px;width:100%;max-width:520px}
+.search input{flex:1;padding:12px 14px;border-radius:12px;border:1px solid #2a2f3a;background:#12151c;color:#e7e9ee;outline:none}
+.search button{padding:12px 16px;border-radius:12px;border:1px solid #2a2f3a;background:#1e222d;color:#e7e9ee;cursor:pointer}
+.wrap{max-width:1100px;margin:0 auto;padding:18px}
+.hint{opacity:.7;margin-bottom:10px}
+.actions{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.actions button{padding:10px 14px;border-radius:12px;border:1px solid #2a2f3a;background:#161a22;color:#e7e9ee;cursor:pointer}
+.loading{padding:10px 12px;border:1px dashed #394053;border-radius:10px;opacity:.9}
+.hidden{display:none}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.card{background:#12151c;border:1px solid #1e2330;border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:10px;min-height:180px}
+.card .row{display:flex;justify-content:space-between;align-items:center}
+.city{font-weight:600;font-size:18px}
+.temp{font-size:36px;font-weight:700}
+.meta{display:flex;gap:12px;opacity:.85;font-size:14px}
+.icon{width:64px;height:64px}
+.forecast{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px}
+.day{background:#0f131a;border:1px solid #1c212d;border-radius:12px;padding:8px;text-align:center}
+.day .d{font-weight:600;margin-bottom:6px}
+.day img{width:42px;height:42px}
+.error{border:1px solid #5b1b1b;background:#1a0f12;color:#ffbcbc}
+@media (max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.search{max-width:none}.cards{grid-template-columns:1fr}.temp{font-size:32px}}
