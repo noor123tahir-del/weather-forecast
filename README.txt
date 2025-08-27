@@ -15,3 +15,6 @@ A clean, responsive weather dashboard built with HTML, CSS and vanilla JavaScrip
 - JavaScript (Fetch API)
 - OpenWeatherMap (Current Weather + 3-day Forecast)
 
+**Important Note: This project includes my free OpenWeatherMap API key so the demo works live on Netlify.  
+> If you fork this project, please replace it with your own key from [OpenWeather](https://home.openweathermap.org/api_keys).**
+
